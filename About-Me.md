@@ -1,6 +1,4 @@
- # About Me
-
-I’m an engineering student learning software development fundamentals and building practical projects in my free time.
+ I’m an engineering student learning software development fundamentals and building practical projects in my free time.
 
 ## What I’m Working On
 - Improving problem-solving skills
