@@ -10,7 +10,6 @@ You can explore individual project case studies below.
 - [About Me](About-Me)
 - [Projects](Projects)
 - [Skills & Tools](Skills-and-Tools)
-- [Learning Roadmap](Learning-Roadmap)
 - [Contact](Contact)
 
 Thanks for visiting! 🚀
